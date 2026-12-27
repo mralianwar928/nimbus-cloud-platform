@@ -1,0 +1,17 @@
+sources:
+  - name: kubernetes-docs
+    license: CC BY 4.0
+    base_url: https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts
+    paths:
+      - overview/components.md
+      - architecture/nodes.md
+      - workloads/pods/_index.md
+      - workloads/controllers/deployment.md
+      - workloads/controllers/job.md
+      - workloads/controllers/cron-jobs.md
+      - services-networking/service.md
+      - services-networking/ingress.md
+      - configuration/configmap.md
+      - configuration/secret.md
+      - storage/volumes.md
+      - storage/persistent-volumes.md
